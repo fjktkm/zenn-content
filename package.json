@@ -5,7 +5,7 @@
     "format": "prettier --write \"**/*.md\""
   },
   "devDependencies": {
-    "prettier": "^3.10.2",
-    "zenn-cli": "^0.5.18"
+    "prettier": "^3.10.3",
+    "zenn-cli": "^0.5.20"
   }
 }
